@@ -2,7 +2,7 @@
   "name": "mnoe-admin-panel",
   "version": "1.0.6",
   "scripts": {
-    "build": "node init && gulp",
+    "build": "gulp",
     "serve": "gulp serve",
     "serve:dist": "gulp serve:dist",
     "test": "gulp test",
